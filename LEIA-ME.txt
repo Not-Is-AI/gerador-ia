@@ -1,0 +1,26 @@
+﻿GREENCODE â€” instalaÃ§Ã£o Windows
+
+1. Instala Python 3.10+ e confirma que `py --version` funciona.
+2. Abre PowerShell ou CMD nesta pasta.
+3. Executa:
+   py -m venv .venv
+   .venv\Scripts\activate
+   py -m pip install -r requirements.txt
+
+4. Configura uma chave NOVA da Groq (nÃ£o reutilizes uma chave que tenhas publicado):
+   PowerShell:
+     $env:GROQ_API_KEY = "A_TUA_CHAVE_NOVA"
+   CMD:
+     set GROQ_API_KEY=A_TUA_CHAVE_NOVA
+
+5. Inicia o site:
+   py app.py
+
+6. Abre no navegador:
+   http://127.0.0.1:5000
+
+Para parar o servidor: Ctrl+C no terminal.
+
+Nota: esta Ã© uma primeira versÃ£o local. NÃ£o a publiques na Internet sem adicionar
+autenticaÃ§Ã£o, limites de utilizaÃ§Ã£o, proteÃ§Ã£o contra abuso e revisÃ£o de seguranÃ§a.
+
