@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreenCode â€” App Builder</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+<header><a class="brand" href="#"><span class="logo">G</span> GREEN<b>CODE</b></a><span class="tag"><i></i> AI APP BUILDER</span></header>
+<main>
+<section class="left">
+<div class="eyebrow">YOUR IDEAS. BUILT WITH AI.</div>
+<h1>O que vamos <em>construir</em> hoje?</h1>
+<p class="intro">Descreve a aplicaÃ§Ã£o que imaginas. A GreenCode transforma a tua ideia em HTML, CSS e JavaScript.</p>
+<div class="promptbox">
+<label for="prompt">DESCREVE A TUA IDEIA</label>
+<textarea id="prompt" maxlength="4000" placeholder="Ex.: Cria um site para uma banda de rock, com uma pÃ¡gina inicial, discografia e calendÃ¡rio de concertos..."></textarea>
+<div class="promptbottom"><span id="count">0 / 4000</span><button id="generate">âœ¦ Gerar aplicaÃ§Ã£o</button></div>
+</div>
+<div class="ideas"><span>EXPERIMENTA</span>
+<button>Um portefÃ³lio pessoal moderno</button>
+<button>Uma pÃ¡gina para uma banda de rock</button>
+<button>Um painel de tarefas interativo</button></div>
+<p id="status" role="status">Pronto para criar.</p>
+<p class="security">A chave da API fica no servidor, nunca no navegador.</p>
+</section>
+<section class="right">
+<div class="workspacehead"><span><i></i> WORKSPACE</span><nav><button class="tab selected" data-view="preview">PrÃ©-visualizaÃ§Ã£o</button><button class="tab" data-view="code">CÃ³digo</button></nav></div>
+<div id="previewView" class="previewview"><div class="browser"><span></span><span></span><span></span><label>greencode.local / preview</label></div>
+<iframe id="preview" title="PrÃ©-visualizaÃ§Ã£o" sandbox="allow-scripts allow-forms"></iframe>
+<div id="empty" class="empty"><strong>âŒ˜</strong><h2>O teu prÃ³ximo projeto comeÃ§a aqui.</h2><p>A prÃ©-visualizaÃ§Ã£o aparece aqui quando a IA gerar a aplicaÃ§Ã£o.</p></div></div>
+<div id="codeView" class="codeview hidden">
+<div class="files"><button class="file selected" data-file="index.html">index.html</button><button class="file" data-file="style.css">style.css</button><button class="file" data-file="script.js">script.js</button></div>
+<textarea id="editor" spellcheck="false" readonly placeholder="O cÃ³digo aparecerÃ¡ aqui."></textarea>
+<div class="codebottom"><span id="filename">index.html</span><button id="updatePreview" disabled>Atualizar prÃ©-visualizaÃ§Ã£o</button></div>
+</div>
+<div class="exportrow"><span id="projectStatus">Nenhum projeto gerado</span><button id="download" disabled>Descarregar projeto ZIP</button></div>
+</section>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
+
